@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f6f8;color:#1c2733}
+header{background:#0b5fa5;color:#fff;text-align:center;padding:22px 16px}header h1{margin:0;font-size:22px;letter-spacing:.5px}header p{margin:6px 0 0;opacity:.9}
+.tabs{display:flex;gap:8px;justify-content:center;padding:14px}.tab{border:1px solid #0b5fa5;background:#fff;color:#0b5fa5;padding:10px 28px;border-radius:999px;font-size:16px;cursor:pointer}.tab.active{background:#0b5fa5;color:#fff}
+main{max-width:860px;margin:0 auto;padding:0 14px 30px}.card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.bar{height:14px;background:#e3e8ee;border-radius:999px;margin-top:10px;overflow:hidden}#progress-fill{height:100%;width:0;background:#d33;transition:width .3s}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.filter,.csv{border:1px solid #c6d2dd;background:#fff;padding:8px 16px;border-radius:999px;cursor:pointer}.filter.active{background:#0b5fa5;color:#fff;border-color:#0b5fa5}.csv{margin-left:auto;background:#157347;color:#fff;border-color:#157347}
+#search{width:100%;padding:12px;border:1px solid #c6d2dd;border-radius:10px;font-size:16px;margin-bottom:14px}
+.kec{background:#fff;border-radius:12px;margin-bottom:10px;box-shadow:0 1px 4px rgba(0,0,0,.06);overflow:hidden}
+.kec-head{display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;flex-wrap:wrap}.kec-head b{flex:1;min-width:160px}
+.kec-prog{font-size:13px;color:#5a6b7a}.mini-bar{width:110px;height:8px;background:#e3e8ee;border-radius:999px;overflow:hidden}.mini-fill{height:100%;background:#d33}
+.badge{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;white-space:nowrap}.badge.sudah{background:#d9f2e3;color:#0f6b3a}.badge.belum{background:#fde0e0;color:#b3261e}.badge.sebagian{background:#fff3cd;color:#8a6d00}
+.kec-actions{display:flex;gap:8px;padding:0 16px 12px}.kec-actions button{border:1px solid #c6d2dd;background:#fff;border-radius:8px;padding:6px 12px;cursor:pointer}
+.sekolah{display:flex;align-items:center;gap:10px;padding:10px 16px;border-top:1px solid #eef2f5;flex-wrap:wrap}.sekolah .info{flex:1;min-width:200px}.sekolah small{display:block;color:#5a6b7a}
+.sekolah button{border:0;border-radius:8px;padding:8px 14px;cursor:pointer;color:#fff}.btn-sudah{background:#157347}.btn-belum{background:#b3261e}
+form label{display:block;margin-bottom:14px;font-weight:600}form select,form input{width:100%;margin-top:6px;padding:12px;border:1px solid #c6d2dd;border-radius:10px;font-size:16px;font-weight:400}
+.primary{width:100%;background:#0b5fa5;color:#fff;border:0;padding:14px;border-radius:10px;font-size:16px;cursor:pointer}
+#form-msg{color:#0f6b3a;font-weight:600}footer{text-align:center;color:#5a6b7a;padding:18px;font-size:13px}
+@media(max-width:560px){.csv{margin-left:0}header h1{font-size:19px}}

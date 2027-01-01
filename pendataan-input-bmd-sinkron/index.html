@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pendataan Input BMD Kecamatan / Sekolah</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>PENDATAAN INPUT BMD</h1>
+  <p>Kecamatan / Sekolah — Kabupaten Sukabumi</p>
+</header>
+<nav class="tabs">
+  <button id="tab-progress" class="tab active" onclick="showTab('progress')">Progress</button>
+  <button id="tab-form" class="tab" onclick="showTab('form')">Isi Form</button>
+</nav>
+  <p id="sync-msg" class="card" style="margin:0 0 14px;text-align:center;font-weight:600">Memuat status…</p>
+<main>
+  <section id="view-progress">
+    <div class="card progress-card">
+      <div id="progress-text">0 dari 1.131 sekolah sudah input (0%)</div>
+      <div class="bar"><div id="progress-fill"></div></div>
+    </div>
+    <div class="filters">
+      <button class="filter active" data-f="semua" onclick="setFilter('semua',this)">Semua</button>
+      <button class="filter" data-f="sudah" onclick="setFilter('sudah',this)">KIB B Sudah</button>
+      <button class="filter" data-f="sudahE" onclick="setFilter('sudahE',this)">KIB E Sudah</button>
+      <button class="filter" data-f="belum" onclick="setFilter('belum',this)">Belum Lengkap</button>
+      <button class="csv" onclick="downloadCSV()">Unduh Rekap CSV</button>
+    </div>
+    <input id="search" type="search" placeholder="Cari sekolah / kecamatan / NPSN…" oninput="render()">
+    <div id="list"></div>
+  </section>
+  <section id="view-form" hidden>
+    <form id="form-isi" class="card">
+      <label>Kecamatan *
+        <select id="f-kecamatan" required onchange="fillSekolah()"><option value="">— Pilih Kecamatan —</option></select>
+      </label>
+      <label>Sekolah *
+        <select id="f-sekolah" required><option value="">— Pilih Sekolah —</option></select>
+      </label>
+      <label>KIB *
+        <select id="f-kib" required><option value="kibB">KIB B — Peralatan dan Mesin</option><option value="kibE">KIB E — Aset Tetap Lainnya</option></select>
+      </label>
+      <label>Nama Penginput *
+        <input id="f-nama" type="text" placeholder="Nama lengkap penginput" required>
+      </label>
+      <label>Catatan
+        <input id="f-catatan" type="text" placeholder="Catatan (boleh kosong)">
+      </label>
+      <button type="submit" class="primary">Simpan — Tandai Sudah Input</button>
+      <p id="form-msg"></p>
+    </form>
+  </section>
+</main>
+<footer>Pendataan Input BMD Kecamatan / Sekolah</footer>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
